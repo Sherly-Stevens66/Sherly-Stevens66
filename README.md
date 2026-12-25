@@ -1,16 +1,16 @@
-## Hi there 👋
+# Sup, I'm Sherly-Stevens66 ⌨️
 
-<!--
-**Sherly-Stevens66/Sherly-Stevens66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small tools, big plans. Computer science student.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔨 Building a self-hosted dashboard
+- 📚 Learning Bash and Elixir
+- 🧪 Exploring performance
+- Ruby
+- R
+- SQL & PostgreSQL
+- Python & pandas
+- Dart
+- Python
+- 🎯 Interested in open source and debugging
+- 🔭 Currently building a bot for personal use
+- 📍 Based in Austin, TX, USA
